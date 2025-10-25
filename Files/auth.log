@@ -1,0 +1,8 @@
+2025-10-23 10:11:00 [INFO]  Login attempt from user=admin
+2025-10-23 10:11:01 [WARN]  Invalid password for user=admin
+2025-10-23 10:11:10 [INFO]  Login attempt from user=jane
+2025-10-23 10:11:11 [INFO]  Authentication success for user=jane
+2025-10-23 10:12:00 [INFO]  Login attempt from user=devops
+2025-10-23 10:12:01 [WARN]  Account locked after 3 failed attempts for user=devops
+2025-10-23 10:13:00 [INFO]  Login attempt from user=root
+2025-10-23 10:13:01 [ERROR] Unauthorized access detected for user=root

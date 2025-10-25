@@ -1,0 +1,7 @@
+2025-10-23T09:00:00Z | Endpoint:/api/products | Duration=210ms
+2025-10-23T09:00:05Z | Endpoint:/api/products | Duration=189ms
+2025-10-23T09:00:10Z | Endpoint:/api/products | Duration=612ms
+2025-10-23T09:00:15Z | Endpoint:/api/orders   | Duration=88ms
+2025-10-23T09:00:20Z | Endpoint:/api/orders   | Duration=1203ms
+2025-10-23T09:00:25Z | Endpoint:/api/orders   | Duration=1410ms
+2025-10-23T09:00:30Z | Endpoint:/api/users    | Duration=275ms

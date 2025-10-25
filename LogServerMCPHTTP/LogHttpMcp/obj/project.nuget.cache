@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "0N3D6LYt1R4=",
+  "success": true,
+  "projectFilePath": "C:\\Extra\\Sessions\\25102025\\LogServerMCPHTTP\\LogHttpMcp\\LogHttpMcp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.extensions.ai.abstractions\\9.10.0\\microsoft.extensions.ai.abstractions.9.10.0.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.0-rc.2.25502.107\\microsoft.extensions.configuration.abstractions.10.0.0-rc.2.25502.107.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0-rc.2.25502.107\\microsoft.extensions.dependencyinjection.abstractions.10.0.0-rc.2.25502.107.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.extensions.diagnostics.abstractions\\10.0.0-rc.2.25502.107\\microsoft.extensions.diagnostics.abstractions.10.0.0-rc.2.25502.107.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\10.0.0-rc.2.25502.107\\microsoft.extensions.fileproviders.abstractions.10.0.0-rc.2.25502.107.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.extensions.hosting.abstractions\\10.0.0-rc.2.25502.107\\microsoft.extensions.hosting.abstractions.10.0.0-rc.2.25502.107.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0-rc.2.25502.107\\microsoft.extensions.logging.abstractions.10.0.0-rc.2.25502.107.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.extensions.options\\10.0.0-rc.2.25502.107\\microsoft.extensions.options.10.0.0-rc.2.25502.107.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.0-rc.2.25502.107\\microsoft.extensions.primitives.10.0.0-rc.2.25502.107.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\modelcontextprotocol\\0.4.0-preview.3\\modelcontextprotocol.0.4.0-preview.3.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\modelcontextprotocol.aspnetcore\\0.4.0-preview.3\\modelcontextprotocol.aspnetcore.0.4.0-preview.3.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\modelcontextprotocol.core\\0.4.0-preview.3\\modelcontextprotocol.core.0.4.0-preview.3.nupkg.sha512"
+  ],
+  "logs": []
+}

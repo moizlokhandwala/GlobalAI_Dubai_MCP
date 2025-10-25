@@ -1,0 +1,7 @@
+mkdir LogServerMCP && cd LogServerMCP
+dotnet new console -n LogServerMCP
+cd LogServerMCP
+dotnet add package ModelContextProtocol --prerelease
+dotnet add package Microsoft.Extensions.Hosting
+npx @modelcontextprotocol/inspector -- dotnet run
+

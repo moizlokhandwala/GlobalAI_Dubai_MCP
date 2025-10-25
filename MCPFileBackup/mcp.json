@@ -1,0 +1,39 @@
+{
+	"servers": {
+		"MSSQL MCP": {
+			"type": "stdio",
+			"command": "C:\\\\Extra\\\\Sessions\\\\demo\\\\MCPMSSql\\\\MssqlMcp.exe",
+			"env": {
+				"CONNECTION_STRING": "Server=MOIZL-LAPTOP\\SQLEXPRESS;Database=catstore;User Id=sa;Password=Moiz@Db123;TrustServerCertificate=True"
+			}
+		},
+		"github/github-mcp-server": {
+			"type": "http",
+			"url": "https://api.githubcopilot.com/mcp/",
+			"gallery": "https://api.mcp.github.com/2025-09-15/v0/servers/ab12cd34-5678-90ef-1234-567890abcdef",
+			"version": "0.13.0"
+		},
+		"microsoftdocs/mcp": {
+			"type": "http",
+			"url": "https://learn.microsoft.com/api/mcp",
+			"gallery": "https://api.mcp.github.com/2025-09-15/v0/servers/e0455530-d34a-4795-8dc6-b2888ae76c27",
+			"version": "1.0.0"
+		},
+		"atlassian/atlassian-mcp-server": {
+			"type": "http",
+			"url": "https://mcp.atlassian.com/v1/sse",
+			"gallery": "https://api.mcp.github.com/2025-09-15/v0/servers/28c650c6-5e61-4ab7-9eb2-505be6350476",
+			"version": "1.0.0"
+		},
+		"my-mcp-server-10e2de4b": {
+			"type": "stdio",
+			"command": "C:\\Extra\\Sessions\\25102025\\LogServerMCP\\LogServerMCP\\bin\\Debug\\net10.0\\LogServerMCP.exe",
+			"args": []
+		},
+		"LogMCPServer": {
+			"url": "http://localhost:3001",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}

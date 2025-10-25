@@ -1,0 +1,13 @@
+2025-10-23 09:15:42 [INFO]  Starting Application...
+2025-10-23 09:15:43 [INFO]  Initializing cache subsystem
+2025-10-23 09:15:45 [WARN]  Cache warming took 4523 ms
+2025-10-23 09:16:10 [INFO]  Listening on port 8080
+2025-10-23 09:17:25 [ERROR] Timeout connecting to SQL server (attempt 1)
+2025-10-23 09:17:30 [ERROR] Timeout connecting to SQL server (attempt 2)
+2025-10-23 09:17:36 [INFO]  Retrying connection...
+2025-10-23 09:17:38 [INFO]  Connection established successfully
+2025-10-23 09:20:00 [INFO]  Request received: GET /api/users
+2025-10-23 09:20:01 [INFO]  Response sent: 200 OK
+2025-10-23 09:21:13 [ERROR] Unhandled exception in user service: IndexOutOfRangeException
+2025-10-23 09:22:10 [INFO]  Application shutdown initiated
+2025-10-23 09:22:12 [INFO]  Application exited cleanly
